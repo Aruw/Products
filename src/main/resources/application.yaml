@@ -1,0 +1,33 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: product
+
+  webflux:
+    base-path: /product-api
+
+  r2dbc:
+    username: myuser
+    password: secret
+    url: r2dbc:postgresql://localhost:5432/product
+
+  sql:
+    init:
+      mode: always
+      platform: postgres
+      data-locations: classpath:/data.sql
+      schema-locations: classpath:/schema.sql
+
+logging:
+  file:
+    name: logs/app.log
+  level:
+    root: INFO
+    com.aruw: DEBUG
+    org.springframework: INFO
+    org.springframework.r2dbc: INFO
+    org.springframework.jdbc.datasource.init: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %logger{36} - %msg%n"

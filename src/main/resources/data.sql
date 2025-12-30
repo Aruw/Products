@@ -1,0 +1,22 @@
+INSERT INTO tb_product (product_title, product_price, product_brand, product_category, product_description, creation_date) VALUES
+('Wireless Mouse', 89.90, 'Logitech', 'Accessories', 'Ergonomic wireless mouse with long battery life.', '2025-08-01 10:30:00'),
+('Mechanical Keyboard', 359.99, 'Keychron', 'Accessories', 'RGB backlit mechanical keyboard with Bluetooth.', '2025-08-02 14:45:00'),
+('27" 4K Monitor', 1999.00, 'LG', 'Displays', 'Ultra HD IPS monitor with HDR support.', '2025-08-03 09:00:00'),
+('USB-C Hub', 129.50, 'Anker', 'Accessories', '7-in-1 USB-C hub with HDMI and Ethernet.', '2025-08-03 11:15:00'),
+('Noise Cancelling Headphones', 799.99, 'Sony', 'Audio', 'Wireless over-ear headphones with active noise cancelling.', '2025-08-04 08:00:00'),
+('Portable SSD 1TB', 529.00, 'Samsung', 'Storage', 'High-speed portable SSD with USB 3.2 interface.', '2025-08-04 08:10:00'),
+('Smartphone Stand', 49.90, 'Ugreen', 'Accessories', 'Adjustable aluminum desk stand for smartphones.', '2025-08-04 08:20:00'),
+('Webcam 1080p', 299.90, 'Logitech', 'Video', 'HD webcam with autofocus and stereo microphones.', '2025-08-04 08:30:00'),
+('Bluetooth Speaker', 199.00, 'JBL', 'Audio', 'Portable waterproof Bluetooth speaker.', '2025-08-04 08:35:00'),
+('Smartwatch Series 8', 1899.00, 'Apple', 'Wearables', 'Smartwatch with health tracking and GPS.', '2025-08-04 08:40:00'),
+('Gaming Chair', 1399.00, 'ThunderX3', 'Furniture', 'Ergonomic gaming chair with lumbar support.', '2025-08-04 08:45:00'),
+('LED Desk Lamp', 119.90, 'Xiaomi', 'Lighting', 'Smart desk lamp with adjustable brightness and color.', '2025-08-04 08:50:00'),
+('Graphics Tablet', 749.00, 'Wacom', 'Peripherals', 'Professional drawing tablet with pen pressure sensitivity.', '2025-08-04 08:55:00'),
+('Laptop Stand', 89.00, 'AmazonBasics', 'Accessories', 'Adjustable and foldable aluminum laptop stand.', '2025-08-04 09:00:00'),
+('External Monitor Arm', 279.00, 'Ergotron', 'Furniture', 'Full-motion dual monitor arm.', '2025-08-04 09:05:00'),
+('Ergonomic Mousepad', 39.00, '3M', 'Accessories', 'Mousepad with wrist support and anti-slip base.', '2025-08-04 09:10:00'),
+('USB Microphone', 499.00, 'Blue', 'Audio', 'Professional USB microphone for streaming and podcasting.', '2025-08-04 09:15:00'),
+('HDMI Cable 2m', 29.90, 'Belkin', 'Cables', 'High-speed HDMI cable with 4K support.', '2025-08-04 09:20:00'),
+('Mechanical Pencil', 19.90, 'Pentel', 'Stationery', '0.5mm fine writing mechanical pencil.', '2025-08-04 09:25:00'),
+('Notebook 15.6" Ryzen 7', 4299.00, 'Acer', 'Computers', 'Laptop with Ryzen 7, 16GB RAM, and 512GB SSD.', '2025-08-04 09:30:00')
+ON CONFLICT (product_title) DO NOTHING;

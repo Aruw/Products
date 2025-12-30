@@ -1,0 +1,25 @@
+package com.aruw.product.handler;
+
+import org.springframework.http.MediaType;
+import org.springframework.stereotype.Component;
+import org.springframework.web.reactive.function.server.ServerRequest;
+import org.springframework.web.reactive.function.server.ServerResponse;
+import reactor.core.publisher.Flux;
+import reactor.core.publisher.Mono;
+
+import java.time.Duration;
+import java.time.LocalDateTime;
+
+@Component
+public class TimeHandler {
+
+    public Mono<ServerResponse> streamTime(ServerRequest request) {
+        Flux<String> timeFlux = Flux.interval(Duration.ofSeconds(1))
+                .map(tick -> "Current time: " + LocalDateTime.now());
+
+        return ServerResponse.ok()
+                .contentType(MediaType.TEXT_EVENT_STREAM)
+                .body(timeFlux, String.class);
+    }
+
+}
