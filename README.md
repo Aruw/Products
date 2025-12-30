@@ -1,4 +1,4 @@
-# 🧩 Product WebFlux API
+# ⚡ Product WebFlux API
 
 A lightweight **Spring WebFlux** API for product management, built with a **reactive and non-blocking** approach.
 
